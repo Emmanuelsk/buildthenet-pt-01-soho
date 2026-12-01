@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="541" height="497" viewBox="0 0 541 497" role="img" aria-label="Topology: Small Office / Home Office Network">
+<title>Topology: Small Office / Home Office Network</title>
+<style>
+svg{color-scheme:light dark}
+.bg{fill:Canvas}
+.ln{stroke:CanvasText;stroke-opacity:.55;stroke-width:1.5}
+.ln.down{stroke-dasharray:5 4}
+.dev{fill:Canvas;stroke:CanvasText;stroke-width:1.5}
+.t{fill:CanvasText;font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+.h{font-size:15px;font-weight:700}
+.lbl{font-size:13px;font-weight:600}
+.sub{font-size:10px;opacity:.65;letter-spacing:.06em}
+.port{font-size:9.5px;opacity:.85;paint-order:stroke;stroke:Canvas;stroke-width:3px;stroke-linejoin:round}
+</style>
+<rect class="bg" fill="none" x="0" y="0" width="541" height="497"/>
+<text class="t h" x="48" y="40">Small Office / Home Office Network</text>
+<line class="ln" stroke="currentColor" x1="290.0" y1="115.0" x2="292.0" y2="278.0"/>
+<line class="ln" stroke="currentColor" x1="292.0" y1="278.0" x2="114.0" y2="423.0"/>
+<line class="ln" stroke="currentColor" x1="292.0" y1="278.0" x2="427.0" y2="426.0"/>
+<text class="t port" text-anchor="middle" x="290.6" y="164.0">Gi0/0</text>
+<text class="t port" text-anchor="middle" x="291.4" y="235.0">Fa0/1</text>
+<text class="t port" text-anchor="middle" x="228.5" y="332.7">Fa0/2</text>
+<text class="t port" text-anchor="middle" x="177.5" y="374.3">Eth0</text>
+<text class="t port" text-anchor="middle" x="323.0" y="315.0">Fa0/3</text>
+<text class="t port" text-anchor="middle" x="396.0" y="395.0">Eth0</text>
+<rect class="dev" fill="none" stroke="currentColor" rx="8" x="224.0" y="92.0" width="132" height="46"/>
+<text class="t lbl" text-anchor="middle" x="290.0" y="113.0">Router-1</text>
+<text class="t sub" text-anchor="middle" x="290.0" y="128.0">ROUTER</text>
+<rect class="dev" fill="none" stroke="currentColor" rx="8" x="226.0" y="255.0" width="132" height="46"/>
+<text class="t lbl" text-anchor="middle" x="292.0" y="276.0">Switch-1</text>
+<text class="t sub" text-anchor="middle" x="292.0" y="291.0">SWITCH</text>
+<rect class="dev" fill="none" stroke="currentColor" rx="8" x="48.0" y="400.0" width="132" height="46"/>
+<text class="t lbl" text-anchor="middle" x="114.0" y="421.0">PC-1</text>
+<text class="t sub" text-anchor="middle" x="114.0" y="436.0">PC</text>
+<rect class="dev" fill="none" stroke="currentColor" rx="8" x="361.0" y="403.0" width="132" height="46"/>
+<text class="t lbl" text-anchor="middle" x="427.0" y="424.0">PC-2</text>
+<text class="t sub" text-anchor="middle" x="427.0" y="439.0">PC</text>
+</svg>
